@@ -20,14 +20,14 @@
         "last_checked_timestamp": "2026-12-01T10:26:08.386806"
     },
     "https://inkafarma.pe/producto/vitamin-d-1000-iu-tableta/005569": {
-        "last_notified_type": "Precio regular",
-        "last_notified_price": 54.9,
-        "last_checked_timestamp": "2026-11-26T03:59:14.073347"
+        "last_notified_type": "Exclusivo oh! y oh! pay",
+        "last_notified_price": 33.8,
+        "last_checked_timestamp": "2026-12-02T17:16:50.900879"
     },
     "https://inkafarma.pe/producto/vivactiv-complejob-efervescente/028971": {
-        "last_notified_type": "Precio regular",
-        "last_notified_price": 17.9,
-        "last_checked_timestamp": "2026-12-01T10:27:07.027704"
+        "last_notified_type": "Exclusivo oh! y oh! pay",
+        "last_notified_price": 11.0,
+        "last_checked_timestamp": "2026-12-02T17:17:16.792337"
     },
     "https://inkafarma.pe/producto/bicarbonato-de-sodio-polvo-solucion-oral/071131": {
         "last_notified_type": "Precio regular",
@@ -35,9 +35,9 @@
         "last_checked_timestamp": "2026-11-29T02:52:15.161220"
     },
     "https://inkafarma.pe/producto/shampoo-tio-nacho-anti-caida-herbolaria-1000-ml/031341": {
-        "last_notified_type": "Precio regular",
-        "last_notified_price": 39.9,
-        "last_checked_timestamp": "2026-12-01T10:26:55.237354"
+        "last_notified_type": "Exclusivo oh! y oh! pay",
+        "last_notified_price": 31.9,
+        "last_checked_timestamp": "2026-12-02T17:17:03.884594"
     },
     "__price_history__": {
         "https://inkafarma.pe/producto/desodorante-gel-invisible-secret-powder-cotton/071389": [
@@ -226,6 +226,11 @@
                 "t": "2026-11-26T03:59:14",
                 "best": 54.9,
                 "regular": 54.9
+            },
+            {
+                "t": "2026-12-02T17:16:49",
+                "best": 33.8,
+                "regular": 54.9
             }
         ],
         "https://inkafarma.pe/producto/shampoo-tio-nacho-anti-caida-herbolaria-1000-ml/031341": [
@@ -247,6 +252,11 @@
             {
                 "t": "2026-12-01T10:26:55",
                 "best": 39.9,
+                "regular": 39.9
+            },
+            {
+                "t": "2026-12-02T17:17:03",
+                "best": 31.9,
                 "regular": 39.9
             }
         ],
@@ -304,6 +314,11 @@
             {
                 "t": "2026-12-01T10:27:07",
                 "best": 17.9,
+                "regular": 17.9
+            },
+            {
+                "t": "2026-12-02T17:17:15",
+                "best": 11.0,
                 "regular": 17.9
             }
         ]

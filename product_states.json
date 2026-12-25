@@ -15,19 +15,19 @@
         "last_checked_timestamp": "2025-10-01T22:18:50.886263"
     },
     "https://inkafarma.pe/producto/desodorante-gel-invisible-secret-powder-cotton/071389": {
-        "last_notified_type": "Precio Promocional",
-        "last_notified_price": 15.5,
-        "last_checked_timestamp": "2026-12-22T03:03:59.843000"
+        "last_notified_type": "Precio regular",
+        "last_notified_price": null,
+        "last_checked_timestamp": "2026-12-25T02:12:24.927965"
     },
     "https://inkafarma.pe/producto/vitamin-d-1000-iu-tableta/005569": {
-        "last_notified_type": "Exclusivo oh! y oh! pay",
-        "last_notified_price": 39.0,
-        "last_checked_timestamp": "2026-12-24T02:17:48.037599"
+        "last_notified_type": "Precio regular",
+        "last_notified_price": 54.9,
+        "last_checked_timestamp": "2026-12-25T02:13:02.572855"
     },
     "https://inkafarma.pe/producto/vivactiv-complejob-efervescente/028971": {
         "last_notified_type": "Exclusivo oh! y oh! pay",
-        "last_notified_price": 12.7,
-        "last_checked_timestamp": "2026-12-24T02:18:14.179562"
+        "last_notified_price": 15.1,
+        "last_checked_timestamp": "2026-12-25T02:13:31.825661"
     },
     "https://inkafarma.pe/producto/bicarbonato-de-sodio-polvo-solucion-oral/071131": {
         "last_notified_type": "Precio regular",
@@ -291,6 +291,11 @@
                 "t": "2026-12-24T02:17:45",
                 "best": 39.0,
                 "regular": 54.9
+            },
+            {
+                "t": "2026-12-25T02:13:02",
+                "best": 54.9,
+                "regular": 54.9
             }
         ],
         "https://inkafarma.pe/producto/shampoo-tio-nacho-anti-caida-herbolaria-1000-ml/031341": [
@@ -399,6 +404,11 @@
             {
                 "t": "2026-12-24T02:18:13",
                 "best": 12.7,
+                "regular": 17.9
+            },
+            {
+                "t": "2026-12-25T02:13:28",
+                "best": 15.1,
                 "regular": 17.9
             }
         ]

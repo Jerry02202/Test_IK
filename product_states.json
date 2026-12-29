@@ -15,9 +15,9 @@
         "last_checked_timestamp": "2025-10-01T22:18:50.886263"
     },
     "https://inkafarma.pe/producto/desodorante-gel-invisible-secret-powder-cotton/071389": {
-        "last_notified_type": "Precio regular",
-        "last_notified_price": null,
-        "last_checked_timestamp": "2026-12-25T02:12:24.927965"
+        "last_notified_type": "Precio Promocional",
+        "last_notified_price": 15.5,
+        "last_checked_timestamp": "2026-12-29T04:08:20.688469"
     },
     "https://inkafarma.pe/producto/vitamin-d-1000-iu-tableta/005569": {
         "last_notified_type": "Precio regular",
@@ -139,6 +139,11 @@
             {
                 "t": "2026-12-26T02:03:15",
                 "best": 16.9,
+                "regular": 16.9
+            },
+            {
+                "t": "2026-12-29T04:08:18",
+                "best": 15.5,
                 "regular": 16.9
             }
         ],

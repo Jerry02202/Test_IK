@@ -15,9 +15,9 @@
         "last_checked_timestamp": "2025-10-01T22:18:50.886263"
     },
     "https://inkafarma.pe/producto/desodorante-gel-invisible-secret-powder-cotton/071389": {
-        "last_notified_type": "Precio Promocional",
-        "last_notified_price": 15.5,
-        "last_checked_timestamp": "2026-12-29T04:08:20.688469"
+        "last_notified_type": "Precio regular",
+        "last_notified_price": 16.9,
+        "last_checked_timestamp": "2027-01-02T02:27:37.432969"
     },
     "https://inkafarma.pe/producto/vitamin-d-1000-iu-tableta/005569": {
         "last_notified_type": "Precio regular",
@@ -25,9 +25,9 @@
         "last_checked_timestamp": "2027-01-01T02:30:22.188323"
     },
     "https://inkafarma.pe/producto/vivactiv-complejob-efervescente/028971": {
-        "last_notified_type": "Exclusivo oh! y oh! pay",
-        "last_notified_price": 15.1,
-        "last_checked_timestamp": "2027-01-01T02:30:48.942629"
+        "last_notified_type": "Precio regular",
+        "last_notified_price": 17.9,
+        "last_checked_timestamp": "2027-01-02T02:28:35.777432"
     },
     "https://inkafarma.pe/producto/bicarbonato-de-sodio-polvo-solucion-oral/071131": {
         "last_notified_type": "Precio regular",
@@ -35,9 +35,9 @@
         "last_checked_timestamp": "2026-11-29T02:52:15.161220"
     },
     "https://inkafarma.pe/producto/shampoo-tio-nacho-anti-caida-herbolaria-1000-ml/031341": {
-        "last_notified_type": "Exclusivo oh! y oh! pay",
-        "last_notified_price": 31.9,
-        "last_checked_timestamp": "2026-12-07T03:03:37.908703"
+        "last_notified_type": "Precio regular",
+        "last_notified_price": 39.9,
+        "last_checked_timestamp": "2027-01-02T02:28:24.355669"
     },
     "__price_history__": {
         "https://inkafarma.pe/producto/desodorante-gel-invisible-secret-powder-cotton/071389": [
@@ -144,6 +144,11 @@
             {
                 "t": "2026-12-29T04:08:18",
                 "best": 15.5,
+                "regular": 16.9
+            },
+            {
+                "t": "2027-01-02T02:27:37",
+                "best": 16.9,
                 "regular": 16.9
             }
         ],
@@ -343,6 +348,11 @@
                 "t": "2026-12-02T17:17:03",
                 "best": 31.9,
                 "regular": 39.9
+            },
+            {
+                "t": "2027-01-02T02:28:24",
+                "best": 39.9,
+                "regular": 39.9
             }
         ],
         "https://inkafarma.pe/producto/vivactiv-complejob-efervescente/028971": [
@@ -439,6 +449,11 @@
             {
                 "t": "2027-01-01T02:30:46",
                 "best": 15.1,
+                "regular": 17.9
+            },
+            {
+                "t": "2027-01-02T02:28:35",
+                "best": 17.9,
                 "regular": 17.9
             }
         ]
